@@ -25,7 +25,7 @@ const WEDDING_CONFIG = {
   effectImage: "assets/effect.png",
   effectEnabled: true,
 
-  videoUrl: "https://www.youtube.com/embed/v1Pc56Y7C-A",
+  videoUrl: "https://www.youtube.com/embed/EaOrBrhwNzs",
 
   gallery: [
     {src:"assets/g1.jpg"},
