@@ -5,7 +5,7 @@
 */
 const WEDDING_CONFIG = {
   groomName: "Văn Trường    ",
-  brideName: " hải Yến ",
+  brideName: " Hải Yến ",
 
   weddingDate: "11/27/2025  11:00:00",
   location: "Tại Địa chỉ:451 Nguyễn Công Trứ, Bích Đà, Ninh Bình",
@@ -51,13 +51,13 @@ const WEDDING_CONFIG = {
       avatar: "assets/g1.jpg",
       name: "Văn Trường  ",
       parents: "Bố: Trần Văn Thanh<br>Mẹ: Đinh Thị Loan",
-      address: "451 Nguyễn Công Trứ, phố Bắc Sơn, P.Bích Đào, TP.Ninh Bình, T.Ninh Bình"
+      address: "Số nhà 451 đường Nguyễn Công Trứ, phố Bắc Sơn, phường Hoa Lư, tỉnh Ninh Bình"
     },
     brideSide: {
       avatar: "assets/g2.jpg",
       name: "Hải Yến ",
       parents: "Bố:Vũ Văn Hải<br>Mẹ: Lê Thị Ánh",
-      address: "Địa chỉ: Thôn Bến, xã Hợp Tiến, thành phố Hải Phòng"
+      address: "Thôn Bến, xã Hợp Tiến, thành phố Hải Phòng"
     }
   },
 
